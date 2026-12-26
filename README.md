@@ -38,6 +38,8 @@ I'm now applying for a BSc in Computer Science for Fall 2027, and preparing for 
 | **[School Management System](https://github.com/aungKphyo/school_management)** | Admin, Teacher and Student dashboards — enrolment, attendance, exam results and fee tracking | Python · Django · MySQL |
 | **[Snack Shop](https://github.com/aungKphyo/project)** | Online snack shop — product browsing, favourites, cart, reviews and an admin dashboard | PHP · MySQL · Bootstrap |
 | **[Tally-Counter](https://github.com/aungKphyo/Tally-Counter)** | Minimalist meditation & 108-bead tally counter · [Live demo](https://tallycounter-eight.vercel.app) | HTML · CSS · JavaScript |
+| **[Tip-Calculator](https://github.com/aungKphyo/Tip-Calculator)** | Simple tip calculator — bill amount + tip % → total · [Live demo](https://aungKphyo.github.io/Tip-Calculator/) | HTML · CSS · JavaScript |
+| **[Loan-Calculator](https://github.com/aungKphyo/Loan-Calculator)** | Simple loan calculator — loan amount, interest rate and months → total repayment · [Live demo](https://aungKphyo.github.io/Loan-Calculator/) | HTML · CSS · JavaScript |
 
 ## More work
 

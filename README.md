@@ -10,6 +10,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-aungKphyo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aungKphyo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aung_Khant_Phyo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aung-khant-phyo-ab46a8455/)
 [![Instagram](https://img.shields.io/badge/Instagram-khant__eeh2007-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/khant_eeh2007)
+[![Telegram](https://img.shields.io/badge/Telegram-@Khanteeh__2007-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Khanteeh_2007)
 
 <img src="https://komarev.com/ghpvc/?username=aungKphyo&color=2563eb&style=for-the-badge&label=PROFILE+VISITORS" alt="Profile visitors" />
 
@@ -78,6 +79,7 @@ I'm now applying for a BSc in Computer Science for Fall 2027, and preparing for 
 - GitHub: [github.com/aungKphyo](https://github.com/aungKphyo)
 - LinkedIn: [linkedin.com/in/aung-khant-phyo-ab46a8455](https://www.linkedin.com/in/aung-khant-phyo-ab46a8455/)
 - Instagram: [instagram.com/khant_eeh2007](https://www.instagram.com/khant_eeh2007)
+- Telegram: [@Khanteeh_2007](https://t.me/Khanteeh_2007)
 - Location: Yangon, Myanmar
 
 ---

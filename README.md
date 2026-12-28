@@ -26,7 +26,7 @@ I'm **Aung Khant Phyo**, a Computer Science applicant from Yangon, Myanmar. I co
 
 I'm now applying for a BSc in Computer Science for Fall 2027, and preparing for the SAT.
 
-- 🎓 Applying for **BSc Computer Science — Fall 2027** (Constructor University, Bremen & SRH University, Heidelberg)
+- 🎓 Applying for **BSc Computer Science — Fall 2027** 
 - 📚 GED — **674/800** (Math 188 · RLA 170 · Science 162 · Social Studies 154)
 - 💻 Training at **YHA Computer Training Center** — Python, PHP, JavaScript, HTML/CSS/Bootstrap, Django, MySQL, Git/GitHub
 - 🌱 Currently learning: **Django, MySQL and JavaScript** — by building projects

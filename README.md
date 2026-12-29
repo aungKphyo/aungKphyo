@@ -18,7 +18,7 @@
 
 | Featured projects | Training | Focus | Building since |
 | :---: | :---: | :---: | :---: |
-| **5** | **YHA Computer Training Center** | **BSc Computer Science, Fall 2027** | **2025** |
+| **3** | **YHA Computer Training Center** | **BSc Computer Science, Fall 2027** | **2025** |
 
 ## About
 

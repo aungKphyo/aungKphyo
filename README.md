@@ -64,8 +64,8 @@ I'm now applying for a BSc in Computer Science for Fall 2027, and preparing for 
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/aungKphyo"><img src="https://github-readme-stats.vercel.app/api?username=aungKphyo&show_icons=true&hide_border=true&theme=transparent&title_color=2563eb&icon_color=2563eb&text_color=475569" alt="Aung Khant Phyo's GitHub stats" /></a>
-  <a href="https://github.com/aungKphyo"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aungKphyo&layout=compact&hide_border=true&theme=transparent&title_color=2563eb&text_color=475569" alt="Top languages" /></a>
+  <a href="https://github.com/aungKphyo"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aungKphyo&theme=github_dark" alt="Aung Khant Phyo's GitHub stats" /></a>
+  <a href="https://github.com/aungKphyo"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aungKphyo&theme=github_dark" alt="Most used languages" /></a>
 </p>
 
 <p align="center">
